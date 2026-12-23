@@ -1,16 +1,27 @@
-## Hi there 👋
+Hello! My name is Mateus Nogueira de Barros t’s a pleasure to have you here.
 
-<!--
-**mateusbarros1730/mateusbarros1730** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Technology • Programming • Data • Cybersecurity
 
-Here are some ideas to get you started:
+I'm building my path in technology, driven by curiosity and the desire to understand how things work, from software and data to the systems that connect our world.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in **programming, data analysis, artificial intelligence and cybersecurity**, with a particular passion for using technology to solve real-world problems and build useful, well-designed solutions.
+
+### 🧠 Currently exploring
+- **Programming:** Python, Java and C++
+- **Databases & Data:** SQL, data analysis and business intelligence
+- **Cybersecurity:** security fundamentals, networks and secure systems
+- **Technology:** AI, software development and automation
+
+### 🚀 NEXUS — Business Systems Ecosystem
+
+NEXUS is a personal project and a long-term vision to explore how connected software systems can improve business operations and decision-making.
+
+It starts with **NEXUS Stock**, an inventory management system, with the broader goal of expanding into purchasing, maintenance, production and quality management, bringing operational processes and data together in one ecosystem.
+
+### 🎬 Beyond Technology
+
+I enjoy reading and watching science fiction. Stories about artificial intelligence, computers and futuristic societies helped spark my curiosity about programming and cybersecurity, turning that curiosity into a desire to understand and build technology myself.
+
+---
+
+"The mystery of life is not a problem to be solved, but a reality to be experienced."
